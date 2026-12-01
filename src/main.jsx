@@ -125,7 +125,15 @@ function App() {
                   const selected = votes[choiceKey] === id
                   return (
                     <article className="card dish" key={id}>
-                      <div className="dish-icon"><Utensils size={20} /></div>
+                      <img
+                        className="dish-photo"
+                        src={new URL(`./assets/dishes/${id}.webp`, import.meta.url).href}
+                        alt={`Illustrative photo of ${name}`}
+                        width="512"
+                        height="384"
+                        loading={index === 0 ? 'eager' : 'lazy'}
+                        decoding="async"
+                      />
                       <h3>{name}</h3>
                       <p className="description">{description}</p>
                       <dl className="nutrition">
