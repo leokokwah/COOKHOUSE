@@ -4,7 +4,7 @@ export const meals = {
   Breakfast: {
     time: '06:00 – 08:00',
     dishes: [
-      ['nasi', 'Nasi Lemak', 'Coconut rice, fried egg, anchovies, cucumber and sambal.', 540, 18, 63, 24, 25],
+      ['nasi', 'Nasi Lemak', 'Coconut rice, fried egg, anchovies, cucumber, peanuts and sambal.', 540, 18, 63, 24, 25],
       ['toast', 'Kaya Toast Set', 'Kaya and butter toast with soft-boiled eggs.', 390, 15, 45, 17, 18],
       ['bee', 'Fried Bee Hoon', 'Rice vermicelli with cabbage, carrots and tofu.', 410, 14, 56, 14, 10],
     ],
@@ -13,7 +13,7 @@ export const meals = {
     time: '11:30 – 13:30',
     dishes: [
       ['chicken', 'Hainanese Chicken Rice', 'Poached chicken, fragrant rice, cucumber and house chilli.', 610, 32, 68, 23, 48],
-      ['laksa', 'Singapore Laksa', 'Rice noodles in coconut broth with fish cake, tofu puffs and bean sprouts.', 580, 24, 61, 26, 37],
+      ['laksa', 'Singapore Laksa', 'Rice noodles in coconut broth with prawns, fish cake, tofu puffs and bean sprouts.', 580, 24, 61, 26, 37],
       ['curry', 'Vegetable Curry Rice', 'Mixed vegetables and tofu simmered in coconut curry, served with rice.', 490, 16, 66, 18, 24],
     ],
   },
@@ -21,10 +21,23 @@ export const meals = {
     time: '17:30 – 19:30',
     dishes: [
       ['satay', 'Chicken Satay Rice Set', 'Grilled chicken skewers, peanut sauce, rice and cucumber.', 620, 34, 68, 24, 32],
-      ['fish', 'Sambal Fish Rice', 'Grilled fish with sambal, steamed rice and seasonal greens.', 520, 30, 58, 18, 22],
+      ['fish', 'Sambal Fish Rice', 'Grilled fish with shrimp sambal, steamed rice and seasonal greens.', 520, 30, 58, 18, 22],
       ['hor', 'Vegetable Hor Fun', 'Flat rice noodles with mushrooms and greens in savoury gravy.', 450, 13, 71, 13, 14],
     ],
   },
+}
+
+// These indicators describe the fictional recipes used in the prototype.
+export const dishIndicators = {
+  nasi: ['Contains fish', 'Egg, fish, peanuts'],
+  toast: ['Vegetarian', 'Egg, milk, wheat'],
+  bee: ['Vegan', 'Soy, wheat'],
+  chicken: ['Contains poultry', 'Soy, wheat'],
+  laksa: ['Contains seafood', 'Crustaceans, fish, soy'],
+  curry: ['Vegan', 'Soy'],
+  satay: ['Contains poultry', 'Peanuts, soy, wheat'],
+  fish: ['Contains seafood', 'Crustaceans, fish'],
+  hor: ['Vegan', 'Soy, wheat'],
 }
 
 export const sampleFeedback = [
